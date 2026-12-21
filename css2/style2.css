@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* fonts */
+@font-face {
+    font-family: 'Open Sans';
+    src: url('../fonts/OpenSans.eot');
+    src: url('../fonts/OpenSans.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/OpenSans.woff2') format('woff2'),
+        url('../fonts/OpenSans.woff') format('woff'),
+        url('../fonts/OpenSans.ttf') format('truetype'),
+        url('../fonts/OpenSans.svg#OpenSans') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.center {
+    width: 70%;
+    margin: 0% auto;
+}
+
+.f_container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.t_center {
+    text-align: center;
+}
+
+header {
+    background-image: url(../img/header_bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 30px;
+    padding-bottom: 200px;
+
+    h1 {
+        font-size: 52px;
+        letter-spacing: 2px;
+        color: #ffffff;
+        font-weight: 300;
+        font-family: "Open Sans", sans-serif;
+        margin-top: 200px;
+        margin-bottom: 20px;
+    }
+
+    input {
+        width: 320px;
+        height: 30px;
+        border: none;
+        padding: 5px;
+    }
+
+    button {
+        width: 120px;
+        height: 30px;
+        background-color: rgb(253, 79, 50);
+        transition: 0.5s;
+        border: none;
+        margin-left: -4px;
+
+        font-size: 16px;
+        letter-spacing: 1px;
+        color: #ffffff;
+        font-weight: 700;
+        font-family: "Open Sans";
+
+        &:hover {
+            background-color: rgba(253, 79, 50, 0.8);
+
+        }
+    }
+}
